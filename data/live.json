@@ -1,30 +1,30 @@
 {
   "version": 2,
   "mode": "live",
-  "generatedAt": "2026-11-30T15:12:10.965Z",
+  "generatedAt": "2026-12-01T05:59:38.205Z",
   "quote": {
     "symbol": "XAUUSD",
-    "price": 3669.899902,
+    "price": 3658.899902,
     "unit": "USD / troy oz",
     "provider": "XAUS",
     "sourceUrl": "https://xaus.com/api/",
-    "asOf": "2026-11-30T15:12:10.965Z",
+    "asOf": "2026-12-01T05:59:38.205Z",
     "stale": false
   },
   "drivers": {
     "dollar": {
-      "value": 123.5978,
-      "previousValue": 123.5253,
-      "change": 0.07250000000000512,
-      "date": "2026-11-20",
+      "value": 123.9881,
+      "previousValue": 124.1034,
+      "change": -0.11529999999999063,
+      "date": "2026-11-27",
       "label": "ดอลลาร์ Broad · FRED",
       "sourceUrl": "https://fred.stlouisfed.org/series/DTWEXBGS"
     },
     "yield10y": {
-      "value": 4.85,
-      "previousValue": 4.91,
-      "change": -0.0600000000000005,
-      "date": "2026-11-25",
+      "value": 4.94,
+      "previousValue": 4.85,
+      "change": 0.09000000000000075,
+      "date": "2026-11-27",
       "label": "US 10Y · FRED",
       "sourceUrl": "https://fred.stlouisfed.org/series/DGS10"
     }
@@ -36,25 +36,25 @@
     "note": "คะแนนคำนวณจากข้อมูลตลาดรายวันและข่าวที่ดึงได้ ไม่ใช่คำแนะนำซื้อขาย",
     "reasons": [
       {
-        "mark": "−",
-        "tone": "negative",
-        "title": "ดอลลาร์แข็งขึ้น",
-        "source": "FRED",
-        "note": "123.60 · เปลี่ยนแปลง +0.07"
-      },
-      {
         "mark": "+",
         "tone": "positive",
-        "title": "ยีลด์ 10Y ลดลง",
+        "title": "ดอลลาร์อ่อนลง",
         "source": "FRED",
-        "note": "4.85% · เปลี่ยนแปลง -0.06"
+        "note": "123.99 · เปลี่ยนแปลง -0.12"
+      },
+      {
+        "mark": "−",
+        "tone": "negative",
+        "title": "ยีลด์ 10Y สูงขึ้น",
+        "source": "FRED",
+        "note": "4.94% · เปลี่ยนแปลง +0.09"
       },
       {
         "mark": "!",
         "tone": "mixed",
         "title": "ข่าวล่าสุดยังต้องยืนยันด้วยราคา",
         "source": "The Guardian",
-        "note": "ข่าวตลาดล่าสุดที่ควรติดตามประกอบการดูราคาทอง"
+        "note": "ข่าวเศรษฐกิจสหรัฐฯ ที่อาจกระทบดอลลาร์ ยีลด์ และราคาทอง"
       }
     ],
     "sources": [
@@ -73,6 +73,21 @@
     ]
   },
   "events": [
+    {
+      "time": "23:00",
+      "date": "The Guardian · 14 ชั่วโมงที่แล้ว",
+      "title": "California opens inquiry into private equity’s multibillion-dollar investment in youth sports",
+      "titleTh": "ข่าวเศรษฐกิจสหรัฐฯ ที่อาจกระทบดอลลาร์ ยีลด์ และราคาทอง",
+      "short": "Investigation will look into if private equity investments into $40bn US market have increased costs to families California ’s new consumer agency ha…",
+      "shortTh": "การเคลื่อนไหวของดอลลาร์เป็นปัจจัยหลักของทอง โดยดอลลาร์อ่อนมักช่วยพยุงราคาทอง แต่ต้องยืนยันกับกราฟจริง",
+      "why": "ข่าวนี้อาจทำให้ตลาดผันผวน แต่ยังสรุปทิศทางเดียวไม่ได้ ต้องดู Actual เทียบคาดการณ์และปฏิกิริยาของดอลลาร์กับยีลด์",
+      "expected": "ข่าวจริง · ไม่มี Forecast",
+      "impact": "medium",
+      "direction": "volatile",
+      "directionLabel": "ต้องจับตา",
+      "sourceLabel": "The Guardian",
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/nov/30/california-private-equity-youth-sports-investigation"
+    },
     {
       "time": "19:00",
       "date": "The Guardian · 26 พ.ย.",
@@ -147,26 +162,27 @@
       "directionLabel": "ต้องจับตา",
       "sourceLabel": "The Guardian",
       "sourceUrl": "https://www.theguardian.com/business/2026/nov/25/consumer-prices-september-october-energy-inflation"
-    },
-    {
-      "time": "04:15",
-      "date": "Federal Reserve · 21 พ.ย.",
-      "title": "Federal Reserve announces College Fed Challenge winners",
-      "titleTh": "ข่าวเศรษฐกิจสหรัฐฯ ที่อาจกระทบดอลลาร์ ยีลด์ และราคาทอง",
-      "short": "Federal Reserve announces College Fed Challenge winners",
-      "shortTh": "ตลาดกำลังจับตาข้อมูลเศรษฐกิจและท่าที Fed เพราะมีผลต่อคาดการณ์ดอกเบี้ย ดอลลาร์ และต้นทุนค่าเสียโอกาสของการถือทอง",
-      "why": "ข่าวนี้อาจทำให้ตลาดผันผวน แต่ยังสรุปทิศทางเดียวไม่ได้ ต้องดู Actual เทียบคาดการณ์และปฏิกิริยาของดอลลาร์กับยีลด์",
-      "expected": "ข่าวจริง · ไม่มี Forecast",
-      "impact": "high",
-      "direction": "volatile",
-      "directionLabel": "ต้องจับตา",
-      "sourceLabel": "Federal Reserve",
-      "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm"
     }
   ],
   "news": [
     {
       "icon": "↗",
+      "label": "The Guardian",
+      "title": "California opens inquiry into private equity’s multibillion-dollar investment in youth sports",
+      "titleTh": "ข่าวเศรษฐกิจสหรัฐฯ ที่อาจกระทบดอลลาร์ ยีลด์ และราคาทอง",
+      "body": "การเคลื่อนไหวของดอลลาร์เป็นปัจจัยหลักของทอง โดยดอลลาร์อ่อนมักช่วยพยุงราคาทอง แต่ต้องยืนยันกับกราฟจริง",
+      "bodyTh": "การเคลื่อนไหวของดอลลาร์เป็นปัจจัยหลักของทอง โดยดอลลาร์อ่อนมักช่วยพยุงราคาทอง แต่ต้องยืนยันกับกราฟจริง",
+      "tone": "ต้องจับตา",
+      "time": "14 ชั่วโมงที่แล้ว",
+      "image": "https://i.guim.co.uk/img/media/dc206fb5609c150afd3a27575305b3e7a48a8f93/415_0_4153_3323/master/4153.jpg?width=140&quality=85&auto=format&fit=max&s=4c91de15fa4e7e40731458c8a0c9b472",
+      "source": "The Guardian",
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/nov/30/california-private-equity-youth-sports-investigation",
+      "publishedAt": "2026-11-30T16:00:01.000Z",
+      "direction": "volatile",
+      "impact": "medium"
+    },
+    {
+      "icon": "◌",
       "label": "The Guardian",
       "title": "China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals",
       "titleTh": "ข่าวตลาดล่าสุดที่ควรติดตามประกอบการดูราคาทอง",
@@ -182,7 +198,7 @@
       "impact": "high"
     },
     {
-      "icon": "◌",
+      "icon": "◍",
       "label": "Federal Reserve · ทางการ",
       "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
       "titleTh": "ข่าวเศรษฐกิจสหรัฐฯ ที่อาจกระทบดอลลาร์ ยีลด์ และราคาทอง",
@@ -198,7 +214,7 @@
       "impact": "medium"
     },
     {
-      "icon": "◍",
+      "icon": "≋",
       "label": "Federal Reserve · ทางการ",
       "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
       "titleTh": "ข่าวเศรษฐกิจสหรัฐฯ ที่อาจกระทบดอลลาร์ ยีลด์ และราคาทอง",
@@ -214,7 +230,7 @@
       "impact": "medium"
     },
     {
-      "icon": "≋",
+      "icon": "↗",
       "label": "The Guardian",
       "title": "UK food inflation could hit 5% next year, Bank of England says",
       "titleTh": "ข่าวเศรษฐกิจสหรัฐฯ ที่อาจกระทบดอลลาร์ ยีลด์ และราคาทอง",
@@ -230,7 +246,7 @@
       "impact": "high"
     },
     {
-      "icon": "↗",
+      "icon": "◌",
       "label": "The Guardian",
       "title": "US inflation hits highest since May after prices climb 3.8% over the last year",
       "titleTh": "ข่าวเศรษฐกิจสหรัฐฯ ที่อาจกระทบดอลลาร์ ยีลด์ และราคาทอง",
@@ -246,7 +262,7 @@
       "impact": "high"
     },
     {
-      "icon": "◌",
+      "icon": "◍",
       "label": "Federal Reserve · ทางการ",
       "title": "Federal Reserve announces College Fed Challenge winners",
       "titleTh": "ข่าวเศรษฐกิจสหรัฐฯ ที่อาจกระทบดอลลาร์ ยีลด์ และราคาทอง",
@@ -262,7 +278,7 @@
       "impact": "high"
     },
     {
-      "icon": "◍",
+      "icon": "≋",
       "label": "Federal Reserve · ทางการ",
       "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
       "titleTh": "ข่าวเศรษฐกิจสหรัฐฯ ที่อาจกระทบดอลลาร์ ยีลด์ และราคาทอง",
@@ -274,22 +290,6 @@
       "source": "Federal Reserve",
       "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
       "publishedAt": "2026-11-20T15:00:00.000Z",
-      "direction": "volatile",
-      "impact": "high"
-    },
-    {
-      "icon": "≋",
-      "label": "Federal Reserve · ทางการ",
-      "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
-      "titleTh": "ข่าวเศรษฐกิจสหรัฐฯ ที่อาจกระทบดอลลาร์ ยีลด์ และราคาทอง",
-      "body": "ตลาดกำลังจับตาข้อมูลเศรษฐกิจและท่าที Fed เพราะมีผลต่อคาดการณ์ดอกเบี้ย ดอลลาร์ และต้นทุนค่าเสียโอกาสของการถือทอง",
-      "bodyTh": "ตลาดกำลังจับตาข้อมูลเศรษฐกิจและท่าที Fed เพราะมีผลต่อคาดการณ์ดอกเบี้ย ดอลลาร์ และต้นทุนค่าเสียโอกาสของการถือทอง",
-      "tone": "ต้องจับตา",
-      "time": "19 พ.ย.",
-      "image": "",
-      "source": "Federal Reserve",
-      "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261119a.htm",
-      "publishedAt": "2026-11-19T16:00:00.000Z",
       "direction": "volatile",
       "impact": "high"
     }
