@@ -1,14 +1,14 @@
 {
   "version": 2,
   "mode": "live",
-  "generatedAt": "2026-12-03T00:54:49.485Z",
+  "generatedAt": "2026-12-04T01:49:52.640Z",
   "quote": {
     "symbol": "XAUUSD",
-    "price": 3646.429932,
+    "price": 3737.22998,
     "unit": "USD / troy oz",
     "provider": "XAUS",
     "sourceUrl": "https://xaus.com/api/",
-    "asOf": "2026-12-03T00:54:49.485Z",
+    "asOf": "2026-12-04T01:49:52.640Z",
     "stale": false
   },
   "drivers": {
@@ -21,10 +21,10 @@
       "sourceUrl": "https://fred.stlouisfed.org/series/DTWEXBGS"
     },
     "yield10y": {
-      "value": 5.06,
-      "previousValue": 4.93,
-      "change": 0.1299999999999999,
-      "date": "2026-12-01",
+      "value": 5.07,
+      "previousValue": 5.06,
+      "change": 0.010000000000000675,
+      "date": "2026-12-02",
       "label": "US 10Y · FRED",
       "sourceUrl": "https://fred.stlouisfed.org/series/DGS10"
     }
@@ -47,7 +47,7 @@
         "tone": "negative",
         "title": "ยีลด์ 10Y สูงขึ้น",
         "source": "FRED",
-        "note": "5.06% · เปลี่ยนแปลง +0.13"
+        "note": "5.07% · เปลี่ยนแปลง +0.01"
       },
       {
         "mark": "!",
@@ -108,7 +108,7 @@
       "date": "The Guardian · 30 พ.ย.",
       "title": "California opens inquiry into private equity’s multibillion-dollar investment in youth sports",
       "titleTh": "ข่าวเศรษฐกิจสหรัฐฯ ที่อาจกระทบดอลลาร์ ยีลด์ และราคาทอง",
-      "short": "Investigation will look into if private equity investments into $40bn US market have increased costs to families California ’s new consumer agency ha…",
+      "short": "Investigation will look into if private equity investments into $40bn US market have increased costs to families Tell us: how much do you pay for you…",
       "shortTh": "การเคลื่อนไหวของดอลลาร์เป็นปัจจัยหลักของทอง โดยดอลลาร์อ่อนมักช่วยพยุงราคาทอง แต่ต้องยืนยันกับกราฟจริง",
       "why": "ข่าวนี้อาจทำให้ตลาดผันผวน แต่ยังสรุปทิศทางเดียวไม่ได้ ต้องดู Actual เทียบคาดการณ์และปฏิกิริยาของดอลลาร์กับยีลด์",
       "expected": "ข่าวจริง · ไม่มี Forecast",
