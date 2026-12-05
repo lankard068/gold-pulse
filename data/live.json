@@ -1,14 +1,14 @@
 {
   "version": 2,
   "mode": "live",
-  "generatedAt": "2026-12-05T03:26:33.087Z",
+  "generatedAt": "2026-12-05T12:29:49.946Z",
   "quote": {
     "symbol": "XAUUSD",
     "price": 3795.149902,
     "unit": "USD / troy oz",
     "provider": "XAUS",
     "sourceUrl": "https://xaus.com/api/",
-    "asOf": "2026-12-05T03:26:33.087Z",
+    "asOf": "2026-12-05T12:29:49.946Z",
     "stale": false
   },
   "drivers": {
@@ -75,7 +75,7 @@
   "events": [
     {
       "time": "04:30",
-      "date": "Federal Reserve · 6 ชั่วโมงที่แล้ว",
+      "date": "Federal Reserve · 15 ชั่วโมงที่แล้ว",
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
       "titleTh": "ข่าวเศรษฐกิจสหรัฐฯ ที่อาจกระทบดอลลาร์ ยีลด์ และราคาทอง",
       "short": "Federal Reserve Board announces approval of application by First Bancorp",
@@ -90,7 +90,7 @@
     },
     {
       "time": "17:00",
-      "date": "The Guardian · 17 ชั่วโมงที่แล้ว",
+      "date": "The Guardian · 4 ธ.ค.",
       "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
       "titleTh": "ข่าวตลาดล่าสุดที่ควรติดตามประกอบการดูราคาทอง",
       "short": "Organisation says energy price shocks sparked by Iran war and possible stock market crash could cut global growth The global economy is at growing ri…",
@@ -173,7 +173,7 @@
       "body": "ตลาดกำลังจับตาข้อมูลเศรษฐกิจและท่าที Fed เพราะมีผลต่อคาดการณ์ดอกเบี้ย ดอลลาร์ และต้นทุนค่าเสียโอกาสของการถือทอง",
       "bodyTh": "ตลาดกำลังจับตาข้อมูลเศรษฐกิจและท่าที Fed เพราะมีผลต่อคาดการณ์ดอกเบี้ย ดอลลาร์ และต้นทุนค่าเสียโอกาสของการถือทอง",
       "tone": "ต้องจับตา",
-      "time": "6 ชั่วโมงที่แล้ว",
+      "time": "15 ชั่วโมงที่แล้ว",
       "image": "",
       "source": "Federal Reserve",
       "sourceUrl": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
@@ -189,7 +189,7 @@
       "body": "ความตึงเครียดด้านการค้าและภูมิรัฐศาสตร์เพิ่มขึ้น ซึ่งอาจหนุนแรงซื้อสินทรัพย์ปลอดภัยอย่างทอง แต่ควรดูทิศทางดอลลาร์ร่วมด้วย",
       "bodyTh": "ความตึงเครียดด้านการค้าและภูมิรัฐศาสตร์เพิ่มขึ้น ซึ่งอาจหนุนแรงซื้อสินทรัพย์ปลอดภัยอย่างทอง แต่ควรดูทิศทางดอลลาร์ร่วมด้วย",
       "tone": "หนุนทอง",
-      "time": "17 ชั่วโมงที่แล้ว",
+      "time": "4 ธ.ค.",
       "image": "https://i.guim.co.uk/img/media/8ba5835b3449eac6318f0ec45c764e3d549602f2/540_0_4492_3592/master/4492.jpg?width=140&quality=85&auto=format&fit=max&s=23115109aefe50ad77a5cb90d6bb2239",
       "source": "The Guardian",
       "sourceUrl": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
@@ -312,7 +312,7 @@
     },
     {
       "name": "MarketWatch",
-      "ok": true,
+      "ok": false,
       "sourceUrl": "https://www.marketwatch.com/"
     },
     {
