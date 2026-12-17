@@ -1,14 +1,14 @@
 {
   "version": 2,
   "mode": "live",
-  "generatedAt": "2026-12-16T22:06:03.799Z",
+  "generatedAt": "2026-12-17T02:41:20.528Z",
   "quote": {
     "symbol": "XAUUSD",
-    "price": 3658.310059,
+    "price": 3677.820068,
     "unit": "USD / troy oz",
     "provider": "XAUS",
     "sourceUrl": "https://xaus.com/api/",
-    "asOf": "2026-12-16T22:06:03.799Z",
+    "asOf": "2026-12-17T02:41:20.528Z",
     "stale": false
   },
   "drivers": {
