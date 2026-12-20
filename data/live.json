@@ -1,25 +1,18 @@
 {
   "version": 2,
   "mode": "live",
-  "generatedAt": "2026-12-19T23:18:39.144Z",
+  "generatedAt": "2026-12-20T02:11:15.081Z",
   "quote": {
     "symbol": "XAUUSD",
     "price": 3657.75,
     "unit": "USD / troy oz",
     "provider": "XAUS",
     "sourceUrl": "https://xaus.com/api/",
-    "asOf": "2026-12-19T23:18:39.144Z",
+    "asOf": "2026-12-20T02:11:15.081Z",
     "stale": false
   },
   "drivers": {
-    "dollar": {
-      "value": 125.1602,
-      "previousValue": 125.2032,
-      "change": -0.042999999999992156,
-      "date": "2026-12-11",
-      "label": "ดอลลาร์ Broad · FRED",
-      "sourceUrl": "https://fred.stlouisfed.org/series/DTWEXBGS"
-    },
+    "dollar": null,
     "yield10y": {
       "value": 4.99,
       "previousValue": 4.9,
@@ -30,18 +23,11 @@
     }
   },
   "analyst": {
-    "score": 50,
-    "direction": "volatile",
-    "label": "ผันผวน / รอดูข้อมูล",
+    "score": 38,
+    "direction": "bearish",
+    "label": "ลบเล็กน้อย",
     "note": "คะแนนคำนวณจากข้อมูลตลาดรายวันและข่าวที่ดึงได้ ไม่ใช่คำแนะนำซื้อขาย",
     "reasons": [
-      {
-        "mark": "+",
-        "tone": "positive",
-        "title": "ดอลลาร์อ่อนลง",
-        "source": "FRED",
-        "note": "125.16 · เปลี่ยนแปลง -0.04"
-      },
       {
         "mark": "−",
         "tone": "negative",
