@@ -1,39 +1,39 @@
 {
   "version": 2,
   "mode": "live",
-  "generatedAt": "2026-12-20T02:11:15.081Z",
+  "generatedAt": "2026-12-20T08:37:39.578Z",
   "quote": {
     "symbol": "XAUUSD",
     "price": 3657.75,
     "unit": "USD / troy oz",
     "provider": "XAUS",
     "sourceUrl": "https://xaus.com/api/",
-    "asOf": "2026-12-20T02:11:15.081Z",
+    "asOf": "2026-12-20T08:37:39.578Z",
     "stale": false
   },
   "drivers": {
-    "dollar": null,
-    "yield10y": {
-      "value": 4.99,
-      "previousValue": 4.9,
-      "change": 0.08999999999999986,
-      "date": "2026-12-17",
-      "label": "US 10Y · FRED",
-      "sourceUrl": "https://fred.stlouisfed.org/series/DGS10"
-    }
+    "dollar": {
+      "value": 125.1602,
+      "previousValue": 125.2032,
+      "change": -0.042999999999992156,
+      "date": "2026-12-11",
+      "label": "ดอลลาร์ Broad · FRED",
+      "sourceUrl": "https://fred.stlouisfed.org/series/DTWEXBGS"
+    },
+    "yield10y": null
   },
   "analyst": {
-    "score": 38,
-    "direction": "bearish",
-    "label": "ลบเล็กน้อย",
+    "score": 62,
+    "direction": "bullish",
+    "label": "บวกเล็กน้อย",
     "note": "คะแนนคำนวณจากข้อมูลตลาดรายวันและข่าวที่ดึงได้ ไม่ใช่คำแนะนำซื้อขาย",
     "reasons": [
       {
-        "mark": "−",
-        "tone": "negative",
-        "title": "ยีลด์ 10Y สูงขึ้น",
+        "mark": "+",
+        "tone": "positive",
+        "title": "ดอลลาร์อ่อนลง",
         "source": "FRED",
-        "note": "4.99% · เปลี่ยนแปลง +0.09"
+        "note": "125.16 · เปลี่ยนแปลง -0.04"
       },
       {
         "mark": "!",
