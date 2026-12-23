@@ -1,14 +1,14 @@
 {
   "version": 2,
   "mode": "live",
-  "generatedAt": "2026-12-22T21:16:07.355Z",
+  "generatedAt": "2026-12-23T01:35:50.713Z",
   "quote": {
     "symbol": "XAUUSD",
-    "price": 3599.530029,
+    "price": 3598.719971,
     "unit": "USD / troy oz",
     "provider": "XAUS",
     "sourceUrl": "https://xaus.com/api/",
-    "asOf": "2026-12-22T21:16:07.355Z",
+    "asOf": "2026-12-23T01:35:50.713Z",
     "stale": false
   },
   "drivers": {
@@ -21,18 +21,18 @@
       "sourceUrl": "https://fred.stlouisfed.org/series/DTWEXBGS"
     },
     "yield10y": {
-      "value": 4.98,
-      "previousValue": 4.99,
-      "change": -0.009999999999999787,
-      "date": "2026-12-18",
+      "value": 5.02,
+      "previousValue": 4.98,
+      "change": 0.03999999999999915,
+      "date": "2026-12-21",
       "label": "US 10Y · FRED",
       "sourceUrl": "https://fred.stlouisfed.org/series/DGS10"
     }
   },
   "analyst": {
-    "score": 53,
-    "direction": "volatile",
-    "label": "ผันผวน / รอดูข้อมูล",
+    "score": 29,
+    "direction": "bearish",
+    "label": "ลบเล็กน้อย",
     "note": "คะแนนคำนวณจากข้อมูลตลาดรายวันและข่าวที่ดึงได้ ไม่ใช่คำแนะนำซื้อขาย",
     "reasons": [
       {
@@ -43,11 +43,11 @@
         "note": "125.88 · เปลี่ยนแปลง +0.10"
       },
       {
-        "mark": "+",
-        "tone": "positive",
-        "title": "ยีลด์ 10Y ลดลง",
+        "mark": "−",
+        "tone": "negative",
+        "title": "ยีลด์ 10Y สูงขึ้น",
         "source": "FRED",
-        "note": "4.98% · เปลี่ยนแปลง -0.01"
+        "note": "5.02% · เปลี่ยนแปลง +0.04"
       },
       {
         "mark": "!",
@@ -75,7 +75,7 @@
   "events": [
     {
       "time": "19:00",
-      "date": "The Guardian · 9 ชั่วโมงที่แล้ว",
+      "date": "The Guardian · 14 ชั่วโมงที่แล้ว",
       "title": "Gold poised for worst year since 2013 and first annual fall in four years",
       "titleTh": "ข่าวทองคำและปัจจัยที่อาจทำให้ XAUUSD เคลื่อนไหว",
       "short": "Often regarded as safe haven against inflation and political turmoil, the metal is down almost 17% since 1 January Gold is poised to suffer its worst…",
@@ -173,7 +173,7 @@
       "body": "ความตึงเครียดด้านการค้าและภูมิรัฐศาสตร์เพิ่มขึ้น ซึ่งอาจหนุนแรงซื้อสินทรัพย์ปลอดภัยอย่างทอง แต่ควรดูทิศทางดอลลาร์ร่วมด้วย",
       "bodyTh": "ความตึงเครียดด้านการค้าและภูมิรัฐศาสตร์เพิ่มขึ้น ซึ่งอาจหนุนแรงซื้อสินทรัพย์ปลอดภัยอย่างทอง แต่ควรดูทิศทางดอลลาร์ร่วมด้วย",
       "tone": "หนุนทอง",
-      "time": "9 ชั่วโมงที่แล้ว",
+      "time": "14 ชั่วโมงที่แล้ว",
       "image": "https://i.guim.co.uk/img/media/f259cd0f244591ff4f49fb2bca067eb047878b8c/818_20_3481_2787/master/3481.jpg?width=140&quality=85&auto=format&fit=max&s=1694bff667b0ae279a65a77274df7bda",
       "source": "The Guardian",
       "sourceUrl": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
