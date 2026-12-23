@@ -1,14 +1,14 @@
 {
   "version": 2,
   "mode": "live",
-  "generatedAt": "2026-12-23T01:35:50.713Z",
+  "generatedAt": "2026-12-23T08:28:36.823Z",
   "quote": {
     "symbol": "XAUUSD",
-    "price": 3598.719971,
+    "price": 3604.709961,
     "unit": "USD / troy oz",
     "provider": "XAUS",
     "sourceUrl": "https://xaus.com/api/",
-    "asOf": "2026-12-23T01:35:50.713Z",
+    "asOf": "2026-12-23T08:28:36.823Z",
     "stale": false
   },
   "drivers": {
@@ -75,7 +75,7 @@
   "events": [
     {
       "time": "19:00",
-      "date": "The Guardian · 14 ชั่วโมงที่แล้ว",
+      "date": "The Guardian · 20 ชั่วโมงที่แล้ว",
       "title": "Gold poised for worst year since 2013 and first annual fall in four years",
       "titleTh": "ข่าวทองคำและปัจจัยที่อาจทำให้ XAUUSD เคลื่อนไหว",
       "short": "Often regarded as safe haven against inflation and political turmoil, the metal is down almost 17% since 1 January Gold is poised to suffer its worst…",
@@ -173,7 +173,7 @@
       "body": "ความตึงเครียดด้านการค้าและภูมิรัฐศาสตร์เพิ่มขึ้น ซึ่งอาจหนุนแรงซื้อสินทรัพย์ปลอดภัยอย่างทอง แต่ควรดูทิศทางดอลลาร์ร่วมด้วย",
       "bodyTh": "ความตึงเครียดด้านการค้าและภูมิรัฐศาสตร์เพิ่มขึ้น ซึ่งอาจหนุนแรงซื้อสินทรัพย์ปลอดภัยอย่างทอง แต่ควรดูทิศทางดอลลาร์ร่วมด้วย",
       "tone": "หนุนทอง",
-      "time": "14 ชั่วโมงที่แล้ว",
+      "time": "20 ชั่วโมงที่แล้ว",
       "image": "https://i.guim.co.uk/img/media/f259cd0f244591ff4f49fb2bca067eb047878b8c/818_20_3481_2787/master/3481.jpg?width=140&quality=85&auto=format&fit=max&s=1694bff667b0ae279a65a77274df7bda",
       "source": "The Guardian",
       "sourceUrl": "https://www.theguardian.com/business/2026/dec/22/gold-poised-for-worst-year-since-2013-and-first-annual-fall-in-four-years",
