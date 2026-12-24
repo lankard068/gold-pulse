@@ -1,14 +1,14 @@
 {
   "version": 2,
   "mode": "live",
-  "generatedAt": "2026-12-24T15:52:31.131Z",
+  "generatedAt": "2026-12-24T21:07:03.277Z",
   "quote": {
     "symbol": "XAUUSD",
-    "price": 3635.830078,
+    "price": 3636.98999,
     "unit": "USD / troy oz",
     "provider": "XAUS",
     "sourceUrl": "https://xaus.com/api/",
-    "asOf": "2026-12-24T15:52:31.131Z",
+    "asOf": "2026-12-24T21:07:03.277Z",
     "stale": false
   },
   "drivers": {
@@ -75,7 +75,7 @@
   "events": [
     {
       "time": "14:00",
-      "date": "The Guardian · 9 ชั่วโมงที่แล้ว",
+      "date": "The Guardian · 14 ชั่วโมงที่แล้ว",
       "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
       "titleTh": "ข่าวตลาดล่าสุดที่ควรติดตามประกอบการดูราคาทอง",
       "short": "Eight big companies expected to make more than double last year’s total after huge rises in oil and gas prices Western oil companies are expected to…",
@@ -173,7 +173,7 @@
       "body": "ความตึงเครียดด้านการค้าและภูมิรัฐศาสตร์เพิ่มขึ้น ซึ่งอาจหนุนแรงซื้อสินทรัพย์ปลอดภัยอย่างทอง แต่ควรดูทิศทางดอลลาร์ร่วมด้วย",
       "bodyTh": "ความตึงเครียดด้านการค้าและภูมิรัฐศาสตร์เพิ่มขึ้น ซึ่งอาจหนุนแรงซื้อสินทรัพย์ปลอดภัยอย่างทอง แต่ควรดูทิศทางดอลลาร์ร่วมด้วย",
       "tone": "หนุนทอง",
-      "time": "9 ชั่วโมงที่แล้ว",
+      "time": "14 ชั่วโมงที่แล้ว",
       "image": "https://i.guim.co.uk/img/media/ae268c045247b0d1c7040c9df0ee085080baf8aa/909_196_4499_3601/master/4499.jpg?width=140&quality=85&auto=format&fit=max&s=825b8e25ab00675e80e2e5718ee06eee",
       "source": "The Guardian",
       "sourceUrl": "https://www.theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
