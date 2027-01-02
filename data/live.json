@@ -1,14 +1,14 @@
 {
   "version": 2,
   "mode": "live",
-  "generatedAt": "2027-01-01T20:17:37.490Z",
+  "generatedAt": "2027-01-02T01:28:13.470Z",
   "quote": {
     "symbol": "XAUUSD",
     "price": 3577.629883,
     "unit": "USD / troy oz",
     "provider": "XAUS",
     "sourceUrl": "https://xaus.com/api/",
-    "asOf": "2027-01-01T20:17:37.490Z",
+    "asOf": "2027-01-02T01:28:13.470Z",
     "stale": false
   },
   "drivers": {
@@ -75,7 +75,7 @@
   "events": [
     {
       "time": "06:20",
-      "date": "The Guardian · 21 ชั่วโมงที่แล้ว",
+      "date": "The Guardian · 1 ม.ค.",
       "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
       "titleTh": "ทรัมป์ตอบโต้หลังการเจรจาสหรัฐฯ–แคนาดากลายเป็นสงครามการค้า",
       "short": "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenge…",
@@ -173,7 +173,7 @@
       "body": "ความตึงเครียดด้านการค้าและภูมิรัฐศาสตร์เพิ่มขึ้น ซึ่งอาจหนุนแรงซื้อสินทรัพย์ปลอดภัยอย่างทอง แต่ควรดูทิศทางดอลลาร์ร่วมด้วย",
       "bodyTh": "ความตึงเครียดด้านการค้าและภูมิรัฐศาสตร์เพิ่มขึ้น ซึ่งอาจหนุนแรงซื้อสินทรัพย์ปลอดภัยอย่างทอง แต่ควรดูทิศทางดอลลาร์ร่วมด้วย",
       "tone": "หนุนทอง",
-      "time": "21 ชั่วโมงที่แล้ว",
+      "time": "1 ม.ค.",
       "image": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=9c42dd8760cb314f28d8371ab1c78977",
       "source": "The Guardian",
       "sourceUrl": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
